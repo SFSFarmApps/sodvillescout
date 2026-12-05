@@ -3,28 +3,28 @@
   "units": "in",
   "sourceUnits": "mm",
   "conversion": "mm/25.4",
-  "updatedUtc": "2026-12-05T07:44:07.844044+00:00",
-  "observedUtc": "2026-12-05T07:00:00+00:00",
+  "updatedUtc": "2026-12-05T16:36:55.102258+00:00",
+  "observedUtc": "2026-12-05T16:00:00+00:00",
   "products": {
     "1": {
-      "id": 164454838,
+      "id": 164555638,
       "subset": "conus_QPE_01H",
-      "observedUtc": "2026-12-05T07:00:00+00:00"
+      "observedUtc": "2026-12-05T16:00:00+00:00"
     },
     "24": {
-      "id": 164461238,
+      "id": 164562038,
       "subset": "conus_QPE_24H",
-      "observedUtc": "2026-12-05T07:00:00+00:00"
+      "observedUtc": "2026-12-05T16:00:00+00:00"
     },
     "48": {
-      "id": 164462438,
+      "id": 164563238,
       "subset": "conus_QPE_48H",
-      "observedUtc": "2026-12-05T07:00:00+00:00"
+      "observedUtc": "2026-12-05T16:00:00+00:00"
     },
     "72": {
-      "id": 164464038,
+      "id": 164564838,
       "subset": "conus_QPE_72H",
-      "observedUtc": "2026-12-05T07:00:00+00:00"
+      "observedUtc": "2026-12-05T16:00:00+00:00"
     }
   },
   "fields": {
@@ -51,9 +51,9 @@
         "lat": 27.944408
       },
       "rain1h": 0.0,
-      "rain24h": 0.0,
-      "rain48h": 0.0,
-      "rain72h": 0.0,
+      "rain24h": 0.01,
+      "rain48h": 0.01,
+      "rain72h": 0.01,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -576,9 +576,9 @@
         "lat": 27.929082
       },
       "rain1h": 0.0,
-      "rain24h": 0.0,
-      "rain48h": 0.0,
-      "rain72h": 0.0,
+      "rain24h": 0.02,
+      "rain48h": 0.02,
+      "rain72h": 0.02,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
