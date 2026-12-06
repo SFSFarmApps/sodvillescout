@@ -3,28 +3,28 @@
   "units": "in",
   "sourceUnits": "mm",
   "conversion": "mm/25.4",
-  "updatedUtc": "2026-12-05T22:51:03.225577+00:00",
-  "observedUtc": "2026-12-05T22:00:00+00:00",
+  "updatedUtc": "2026-12-06T13:28:10.188627+00:00",
+  "observedUtc": "2026-12-06T13:00:00+00:00",
   "products": {
     "1": {
-      "id": 164622838,
+      "id": 164790838,
       "subset": "conus_QPE_01H",
-      "observedUtc": "2026-12-05T22:00:00+00:00"
+      "observedUtc": "2026-12-06T13:00:00+00:00"
     },
     "24": {
-      "id": 164629238,
+      "id": 164797238,
       "subset": "conus_QPE_24H",
-      "observedUtc": "2026-12-05T22:00:00+00:00"
+      "observedUtc": "2026-12-06T13:00:00+00:00"
     },
     "48": {
-      "id": 164630438,
+      "id": 164798438,
       "subset": "conus_QPE_48H",
-      "observedUtc": "2026-12-05T22:00:00+00:00"
+      "observedUtc": "2026-12-06T13:00:00+00:00"
     },
     "72": {
-      "id": 164632038,
+      "id": 164800038,
       "subset": "conus_QPE_72H",
-      "observedUtc": "2026-12-05T22:00:00+00:00"
+      "observedUtc": "2026-12-06T13:00:00+00:00"
     }
   },
   "fields": {
@@ -51,7 +51,7 @@
         "lat": 27.944408
       },
       "rain1h": 0.0,
-      "rain24h": 0.01,
+      "rain24h": 0.0,
       "rain48h": 0.01,
       "rain72h": 0.01,
       "rain7d": null,
@@ -170,10 +170,10 @@
         "lon": -97.282028,
         "lat": 28.07594
       },
-      "rain1h": 0.0,
-      "rain24h": 0.0,
-      "rain48h": 0.0,
-      "rain72h": 0.0,
+      "rain1h": 0.01,
+      "rain24h": 0.01,
+      "rain48h": 0.01,
+      "rain72h": 0.01,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -365,10 +365,10 @@
         "lon": -97.279577,
         "lat": 28.067001
       },
-      "rain1h": 0.0,
-      "rain24h": 0.0,
-      "rain48h": 0.0,
-      "rain72h": 0.0,
+      "rain1h": 0.01,
+      "rain24h": 0.01,
+      "rain48h": 0.01,
+      "rain72h": 0.01,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -380,10 +380,10 @@
         "lon": -97.285593,
         "lat": 28.070746
       },
-      "rain1h": 0.0,
-      "rain24h": 0.0,
-      "rain48h": 0.0,
-      "rain72h": 0.0,
+      "rain1h": 0.01,
+      "rain24h": 0.01,
+      "rain48h": 0.01,
+      "rain72h": 0.01,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -576,7 +576,7 @@
         "lat": 27.929082
       },
       "rain1h": 0.0,
-      "rain24h": 0.02,
+      "rain24h": 0.0,
       "rain48h": 0.02,
       "rain72h": 0.02,
       "rain7d": null,
@@ -770,10 +770,10 @@
         "lon": -97.297427,
         "lat": 28.065438
       },
-      "rain1h": 0.0,
-      "rain24h": 0.0,
-      "rain48h": 0.0,
-      "rain72h": 0.0,
+      "rain1h": 0.01,
+      "rain24h": 0.01,
+      "rain48h": 0.01,
+      "rain72h": 0.01,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
