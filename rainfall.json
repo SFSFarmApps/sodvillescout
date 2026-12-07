@@ -3,28 +3,28 @@
   "units": "in",
   "sourceUnits": "mm",
   "conversion": "mm/25.4",
-  "updatedUtc": "2026-12-07T02:53:31.396241+00:00",
-  "observedUtc": "2026-12-07T02:00:00+00:00",
+  "updatedUtc": "2026-12-07T13:20:34.833607+00:00",
+  "observedUtc": "2026-12-07T12:00:00+00:00",
   "products": {
     "1": {
-      "id": 164936438,
+      "id": 165060038,
       "subset": "conus_QPE_01H",
-      "observedUtc": "2026-12-07T02:00:00+00:00"
+      "observedUtc": "2026-12-07T13:00:00+00:00"
     },
     "24": {
-      "id": 164942838,
+      "id": 165066438,
       "subset": "conus_QPE_24H",
-      "observedUtc": "2026-12-07T02:00:00+00:00"
+      "observedUtc": "2026-12-07T13:00:00+00:00"
     },
     "48": {
-      "id": 164944038,
+      "id": 165056438,
       "subset": "conus_QPE_48H",
-      "observedUtc": "2026-12-07T02:00:00+00:00"
+      "observedUtc": "2026-12-07T12:00:00+00:00"
     },
     "72": {
-      "id": 164945638,
+      "id": 165058038,
       "subset": "conus_QPE_72H",
-      "observedUtc": "2026-12-07T02:00:00+00:00"
+      "observedUtc": "2026-12-07T12:00:00+00:00"
     }
   },
   "fields": {
@@ -52,7 +52,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.01,
+      "rain48h": 0.0,
       "rain72h": 0.01,
       "rain7d": null,
       "daysSince010": null,
@@ -171,7 +171,7 @@
         "lat": 28.07594
       },
       "rain1h": 0.0,
-      "rain24h": 0.1,
+      "rain24h": 0.09,
       "rain48h": 0.1,
       "rain72h": 0.1,
       "rain7d": null,
@@ -351,7 +351,7 @@
         "lat": 28.06991
       },
       "rain1h": 0.0,
-      "rain24h": 0.03,
+      "rain24h": 0.02,
       "rain48h": 0.03,
       "rain72h": 0.03,
       "rain7d": null,
@@ -366,7 +366,7 @@
         "lat": 28.067001
       },
       "rain1h": 0.0,
-      "rain24h": 0.04,
+      "rain24h": 0.03,
       "rain48h": 0.04,
       "rain72h": 0.04,
       "rain7d": null,
@@ -381,7 +381,7 @@
         "lat": 28.070746
       },
       "rain1h": 0.0,
-      "rain24h": 0.04,
+      "rain24h": 0.03,
       "rain48h": 0.04,
       "rain72h": 0.04,
       "rain7d": null,
@@ -577,7 +577,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.02,
+      "rain48h": 0.0,
       "rain72h": 0.02,
       "rain7d": null,
       "daysSince010": null,
@@ -771,7 +771,7 @@
         "lat": 28.065438
       },
       "rain1h": 0.0,
-      "rain24h": 0.1,
+      "rain24h": 0.09,
       "rain48h": 0.1,
       "rain72h": 0.1,
       "rain7d": null,
