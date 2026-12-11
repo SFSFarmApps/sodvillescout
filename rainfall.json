@@ -3,28 +3,28 @@
   "units": "in",
   "sourceUnits": "mm",
   "conversion": "mm/25.4",
-  "updatedUtc": "2026-12-10T18:57:18.488935+00:00",
-  "observedUtc": "2026-12-10T18:00:00+00:00",
+  "updatedUtc": "2026-12-11T09:43:44.187918+00:00",
+  "observedUtc": "2026-12-11T09:00:00+00:00",
   "products": {
     "1": {
-      "id": 165922038,
+      "id": 166096838,
       "subset": "conus_QPE_01H",
-      "observedUtc": "2026-12-10T18:00:00+00:00"
+      "observedUtc": "2026-12-11T09:00:00+00:00"
     },
     "24": {
-      "id": 165928438,
+      "id": 166098438,
       "subset": "conus_QPE_24H",
-      "observedUtc": "2026-12-10T18:00:00+00:00"
+      "observedUtc": "2026-12-11T09:00:00+00:00"
     },
     "48": {
-      "id": 165930038,
+      "id": 166099238,
       "subset": "conus_QPE_48H",
-      "observedUtc": "2026-12-10T18:00:00+00:00"
+      "observedUtc": "2026-12-11T09:00:00+00:00"
     },
     "72": {
-      "id": 165931638,
+      "id": 166100038,
       "subset": "conus_QPE_72H",
-      "observedUtc": "2026-12-10T18:00:00+00:00"
+      "observedUtc": "2026-12-11T09:00:00+00:00"
     }
   },
   "fields": {
@@ -517,7 +517,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.01,
+      "rain48h": 0.0,
       "rain72h": 0.01,
       "rain7d": null,
       "daysSince010": null,
@@ -682,7 +682,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.01,
+      "rain48h": 0.0,
       "rain72h": 0.01,
       "rain7d": null,
       "daysSince010": null,
@@ -697,7 +697,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.01,
+      "rain48h": 0.0,
       "rain72h": 0.01,
       "rain7d": null,
       "daysSince010": null,
@@ -712,7 +712,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.02,
+      "rain48h": 0.0,
       "rain72h": 0.02,
       "rain7d": null,
       "daysSince010": null,
@@ -802,7 +802,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.02,
+      "rain48h": 0.0,
       "rain72h": 0.02,
       "rain7d": null,
       "daysSince010": null,
@@ -937,7 +937,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.05,
+      "rain48h": 0.04,
       "rain72h": 0.05,
       "rain7d": null,
       "daysSince010": null,
@@ -952,7 +952,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.05,
+      "rain48h": 0.04,
       "rain72h": 0.05,
       "rain7d": null,
       "daysSince010": null,
@@ -1117,7 +1117,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.06,
+      "rain48h": 0.04,
       "rain72h": 0.06,
       "rain7d": null,
       "daysSince010": null,
@@ -1132,7 +1132,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.07,
+      "rain48h": 0.05,
       "rain72h": 0.07,
       "rain7d": null,
       "daysSince010": null,
@@ -1432,7 +1432,7 @@
       },
       "rain1h": 0.0,
       "rain24h": 0.0,
-      "rain48h": 0.07,
+      "rain48h": 0.05,
       "rain72h": 0.07,
       "rain7d": null,
       "daysSince010": null,
