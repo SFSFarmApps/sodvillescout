@@ -3,28 +3,28 @@
   "units": "in",
   "sourceUnits": "mm",
   "conversion": "mm/25.4",
-  "updatedUtc": "2026-12-17T09:46:47.015277+00:00",
-  "observedUtc": "2026-12-17T09:00:00+00:00",
+  "updatedUtc": "2026-12-17T16:06:03.605044+00:00",
+  "observedUtc": "2026-12-17T15:00:00+00:00",
   "products": {
     "1": {
-      "id": 167702838,
+      "id": 167770438,
       "subset": "conus_QPE_01H",
-      "observedUtc": "2026-12-17T09:00:00+00:00"
+      "observedUtc": "2026-12-17T15:00:00+00:00"
     },
     "24": {
-      "id": 167709238,
+      "id": 167776838,
       "subset": "conus_QPE_24H",
-      "observedUtc": "2026-12-17T09:00:00+00:00"
+      "observedUtc": "2026-12-17T15:00:00+00:00"
     },
     "48": {
-      "id": 167713638,
+      "id": 167781238,
       "subset": "conus_QPE_48H",
-      "observedUtc": "2026-12-17T09:00:00+00:00"
+      "observedUtc": "2026-12-17T15:00:00+00:00"
     },
     "72": {
-      "id": 167712038,
+      "id": 167779638,
       "subset": "conus_QPE_72H",
-      "observedUtc": "2026-12-17T09:00:00+00:00"
+      "observedUtc": "2026-12-17T15:00:00+00:00"
     }
   },
   "fields": {
@@ -38,7 +38,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -53,7 +53,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -68,7 +68,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.07,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -83,7 +83,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -98,7 +98,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -113,7 +113,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -128,7 +128,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.08,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -143,7 +143,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -158,7 +158,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -173,7 +173,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -188,7 +188,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -203,7 +203,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -218,7 +218,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -233,7 +233,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -248,7 +248,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -263,7 +263,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -293,7 +293,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -308,7 +308,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -323,7 +323,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -338,7 +338,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -353,7 +353,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -368,7 +368,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -383,7 +383,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -398,7 +398,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -413,7 +413,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -428,7 +428,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -443,7 +443,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -458,7 +458,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -473,7 +473,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -488,7 +488,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -503,7 +503,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -518,7 +518,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -533,7 +533,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -548,7 +548,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.07,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -563,7 +563,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.07,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -578,7 +578,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -608,7 +608,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -623,7 +623,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -638,7 +638,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -653,7 +653,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -668,7 +668,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -683,7 +683,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -698,7 +698,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.08,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -713,7 +713,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -728,7 +728,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -743,7 +743,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -758,7 +758,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -773,7 +773,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -788,7 +788,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -803,7 +803,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -818,7 +818,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -833,7 +833,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -848,7 +848,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -863,7 +863,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -893,7 +893,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -908,7 +908,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -923,7 +923,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.07,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -968,7 +968,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -983,7 +983,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -998,7 +998,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1028,7 +1028,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1058,7 +1058,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1073,7 +1073,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1088,7 +1088,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.07,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1103,7 +1103,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1118,7 +1118,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1133,7 +1133,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1148,7 +1148,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1163,7 +1163,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1178,7 +1178,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1193,7 +1193,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.01,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1208,7 +1208,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1223,7 +1223,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1238,7 +1238,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1253,7 +1253,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1268,7 +1268,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1313,7 +1313,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1328,7 +1328,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.06,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1343,7 +1343,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.06,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1358,7 +1358,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1373,7 +1373,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1388,7 +1388,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1403,7 +1403,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1418,7 +1418,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1433,7 +1433,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.07,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1448,7 +1448,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1463,7 +1463,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1508,7 +1508,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.09,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1523,7 +1523,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1538,7 +1538,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1553,7 +1553,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1568,7 +1568,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.05,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1583,7 +1583,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1598,7 +1598,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1613,7 +1613,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1628,7 +1628,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.11,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1643,7 +1643,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.11,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1658,7 +1658,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.06,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1673,7 +1673,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1688,7 +1688,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.02,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1703,7 +1703,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1718,7 +1718,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1733,7 +1733,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1748,7 +1748,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1763,7 +1763,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1778,7 +1778,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.04,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1793,7 +1793,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.06,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1808,7 +1808,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.03,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1823,7 +1823,7 @@
       "rain1h": 0.0,
       "rain24h": 0.0,
       "rain48h": 0.0,
-      "rain72h": 0.11,
+      "rain72h": 0.0,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
