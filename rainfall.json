@@ -3,28 +3,28 @@
   "units": "in",
   "sourceUnits": "mm",
   "conversion": "mm/25.4",
-  "updatedUtc": "2026-12-21T17:54:11.998121+00:00",
-  "observedUtc": "2026-12-21T17:00:00+00:00",
+  "updatedUtc": "2026-12-22T00:32:52.214164+00:00",
+  "observedUtc": "2026-12-22T00:00:00+00:00",
   "products": {
     "1": {
-      "id": 168937638,
+      "id": 169016038,
       "subset": "conus_QPE_01H",
-      "observedUtc": "2026-12-21T17:00:00+00:00"
+      "observedUtc": "2026-12-22T00:00:00+00:00"
     },
     "24": {
-      "id": 168944038,
+      "id": 169022438,
       "subset": "conus_QPE_24H",
-      "observedUtc": "2026-12-21T17:00:00+00:00"
+      "observedUtc": "2026-12-22T00:00:00+00:00"
     },
     "48": {
-      "id": 168945638,
+      "id": 169024038,
       "subset": "conus_QPE_48H",
-      "observedUtc": "2026-12-21T17:00:00+00:00"
+      "observedUtc": "2026-12-22T00:00:00+00:00"
     },
     "72": {
-      "id": 168947238,
+      "id": 169025638,
       "subset": "conus_QPE_72H",
-      "observedUtc": "2026-12-21T17:00:00+00:00"
+      "observedUtc": "2026-12-22T00:00:00+00:00"
     }
   },
   "fields": {
@@ -70,7 +70,7 @@
       "rain48h": 0.35,
       "rain72h": 0.35,
       "rain7d": null,
-      "daysSince010": 1.2,
+      "daysSince010": 1.4,
       "daysSince050": null
     },
     "ff6960f4-cb0c-44df-bda6-f457be1e9880": {
@@ -100,7 +100,7 @@
       "rain48h": 0.24,
       "rain72h": 0.24,
       "rain7d": null,
-      "daysSince010": 1.2,
+      "daysSince010": 1.4,
       "daysSince050": null
     },
     "a003fe9d-fb5b-4d36-8967-b43d86e18708": {
@@ -115,7 +115,7 @@
       "rain48h": 0.3,
       "rain72h": 0.3,
       "rain7d": null,
-      "daysSince010": 1.2,
+      "daysSince010": 1.4,
       "daysSince050": null
     },
     "ee299f8a-821e-419d-ba72-eb0e508792a7": {
@@ -550,7 +550,7 @@
       "rain48h": 0.16,
       "rain72h": 0.16,
       "rain7d": null,
-      "daysSince010": 1.2,
+      "daysSince010": 1.4,
       "daysSince050": null
     },
     "24aeddfb-2b3d-4ceb-93da-a64e5af2f9c0": {
@@ -565,7 +565,7 @@
       "rain48h": 0.16,
       "rain72h": 0.16,
       "rain7d": null,
-      "daysSince010": 1.2,
+      "daysSince010": 1.4,
       "daysSince050": null
     },
     "ddfc015f-b139-4604-89a6-643b728cad80": {
@@ -640,8 +640,8 @@
       "rain48h": 0.73,
       "rain72h": 0.73,
       "rain7d": null,
-      "daysSince010": 1.2,
-      "daysSince050": 1.2
+      "daysSince010": 1.4,
+      "daysSince050": 1.4
     },
     "3c9846d7-5e43-41a1-b8c2-c888d1d7acdf": {
       "fieldName": "Smith West 1971",
@@ -745,7 +745,7 @@
       "rain48h": 0.24,
       "rain72h": 0.24,
       "rain7d": null,
-      "daysSince010": 1.2,
+      "daysSince010": 1.4,
       "daysSince050": null
     },
     "0d5168ef-ed09-4773-9d39-2966bedbfef0": {
@@ -760,7 +760,7 @@
       "rain48h": 0.22,
       "rain72h": 0.22,
       "rain7d": null,
-      "daysSince010": 1.2,
+      "daysSince010": 1.4,
       "daysSince050": null
     },
     "27100ab0-8432-4ffc-b6a2-763ec750763b": {
@@ -970,7 +970,7 @@
       "rain48h": 0.27,
       "rain72h": 0.27,
       "rain7d": null,
-      "daysSince010": 1.2,
+      "daysSince010": 1.4,
       "daysSince050": null
     },
     "182fa0a2-c907-4cd4-8da8-da1d2543c126": {
@@ -1103,7 +1103,7 @@
       "rain1h": 0.0,
       "rain24h": 0.11,
       "rain48h": 0.17,
-      "rain72h": 0.18,
+      "rain72h": 0.17,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1148,7 +1148,7 @@
       "rain1h": 0.0,
       "rain24h": 0.11,
       "rain48h": 0.12,
-      "rain72h": 0.13,
+      "rain72h": 0.12,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1223,7 +1223,7 @@
       "rain1h": 0.0,
       "rain24h": 0.1,
       "rain48h": 0.13,
-      "rain72h": 0.14,
+      "rain72h": 0.13,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
@@ -1373,7 +1373,7 @@
       "rain1h": 0.0,
       "rain24h": 0.21,
       "rain48h": 0.23,
-      "rain72h": 0.24,
+      "rain72h": 0.23,
       "rain7d": null,
       "daysSince010": null,
       "daysSince050": null
