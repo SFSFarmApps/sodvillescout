@@ -3,28 +3,28 @@
   "units": "in",
   "sourceUnits": "mm",
   "conversion": "mm/25.4",
-  "updatedUtc": "2026-12-25T20:53:13.257651+00:00",
-  "observedUtc": "2026-12-25T20:00:00+00:00",
+  "updatedUtc": "2026-12-26T01:10:10.918243+00:00",
+  "observedUtc": "2026-12-26T00:00:00+00:00",
   "products": {
     "1": {
-      "id": 170046038,
+      "id": 170102038,
       "subset": "conus_QPE_01H",
-      "observedUtc": "2026-12-25T20:00:00+00:00"
+      "observedUtc": "2026-12-26T01:00:00+00:00"
     },
     "24": {
-      "id": 170051638,
+      "id": 170097238,
       "subset": "conus_QPE_24H",
-      "observedUtc": "2026-12-25T20:00:00+00:00"
+      "observedUtc": "2026-12-26T00:00:00+00:00"
     },
     "48": {
-      "id": 170053238,
+      "id": 170098838,
       "subset": "conus_QPE_48H",
-      "observedUtc": "2026-12-25T20:00:00+00:00"
+      "observedUtc": "2026-12-26T00:00:00+00:00"
     },
     "72": {
-      "id": 170054838,
+      "id": 170100438,
       "subset": "conus_QPE_72H",
-      "observedUtc": "2026-12-25T20:00:00+00:00"
+      "observedUtc": "2026-12-26T00:00:00+00:00"
     }
   },
   "fields": {
@@ -70,7 +70,7 @@
       "rain48h": 0.0,
       "rain72h": 0.0,
       "rain7d": null,
-      "daysSince010": 5.3,
+      "daysSince010": 5.5,
       "daysSince050": null
     },
     "ff6960f4-cb0c-44df-bda6-f457be1e9880": {
@@ -100,7 +100,7 @@
       "rain48h": 0.0,
       "rain72h": 0.0,
       "rain7d": null,
-      "daysSince010": 5.3,
+      "daysSince010": 5.5,
       "daysSince050": null
     },
     "a003fe9d-fb5b-4d36-8967-b43d86e18708": {
@@ -115,7 +115,7 @@
       "rain48h": 0.0,
       "rain72h": 0.0,
       "rain7d": null,
-      "daysSince010": 5.3,
+      "daysSince010": 5.5,
       "daysSince050": null
     },
     "ee299f8a-821e-419d-ba72-eb0e508792a7": {
@@ -550,7 +550,7 @@
       "rain48h": 0.0,
       "rain72h": 0.0,
       "rain7d": null,
-      "daysSince010": 5.3,
+      "daysSince010": 5.5,
       "daysSince050": null
     },
     "24aeddfb-2b3d-4ceb-93da-a64e5af2f9c0": {
@@ -565,7 +565,7 @@
       "rain48h": 0.0,
       "rain72h": 0.0,
       "rain7d": null,
-      "daysSince010": 5.3,
+      "daysSince010": 5.5,
       "daysSince050": null
     },
     "ddfc015f-b139-4604-89a6-643b728cad80": {
@@ -640,8 +640,8 @@
       "rain48h": 0.0,
       "rain72h": 0.0,
       "rain7d": null,
-      "daysSince010": 5.3,
-      "daysSince050": 5.3
+      "daysSince010": 5.5,
+      "daysSince050": 5.5
     },
     "3c9846d7-5e43-41a1-b8c2-c888d1d7acdf": {
       "fieldName": "Smith West 1971",
@@ -745,7 +745,7 @@
       "rain48h": 0.0,
       "rain72h": 0.0,
       "rain7d": null,
-      "daysSince010": 5.3,
+      "daysSince010": 5.5,
       "daysSince050": null
     },
     "0d5168ef-ed09-4773-9d39-2966bedbfef0": {
@@ -760,7 +760,7 @@
       "rain48h": 0.0,
       "rain72h": 0.0,
       "rain7d": null,
-      "daysSince010": 5.3,
+      "daysSince010": 5.5,
       "daysSince050": null
     },
     "27100ab0-8432-4ffc-b6a2-763ec750763b": {
@@ -970,7 +970,7 @@
       "rain48h": 0.0,
       "rain72h": 0.0,
       "rain7d": null,
-      "daysSince010": 5.3,
+      "daysSince010": 5.5,
       "daysSince050": null
     },
     "182fa0a2-c907-4cd4-8da8-da1d2543c126": {
