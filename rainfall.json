@@ -3,28 +3,28 @@
   "units": "in",
   "sourceUnits": "mm",
   "conversion": "mm/25.4",
-  "updatedUtc": "2026-12-28T18:12:09.396638+00:00",
-  "observedUtc": "2026-12-28T17:00:00+00:00",
+  "updatedUtc": "2026-12-29T01:52:16.664518+00:00",
+  "observedUtc": "2026-12-29T01:00:00+00:00",
   "products": {
     "1": {
-      "id": 170823238,
+      "id": 170908438,
       "subset": "conus_QPE_01H",
-      "observedUtc": "2026-12-28T17:00:00+00:00"
+      "observedUtc": "2026-12-29T01:00:00+00:00"
     },
     "24": {
-      "id": 170827238,
+      "id": 170914838,
       "subset": "conus_QPE_24H",
-      "observedUtc": "2026-12-28T17:00:00+00:00"
+      "observedUtc": "2026-12-29T01:00:00+00:00"
     },
     "48": {
-      "id": 170828038,
+      "id": 170916438,
       "subset": "conus_QPE_48H",
-      "observedUtc": "2026-12-28T17:00:00+00:00"
+      "observedUtc": "2026-12-29T01:00:00+00:00"
     },
     "72": {
-      "id": 170829238,
+      "id": 170918038,
       "subset": "conus_QPE_72H",
-      "observedUtc": "2026-12-28T17:00:00+00:00"
+      "observedUtc": "2026-12-29T01:00:00+00:00"
     }
   },
   "fields": {
